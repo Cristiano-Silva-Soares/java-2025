@@ -1,0 +1,3 @@
+br\com\basic\lib\App.class
+br\com\basic\lib\models\Livro.class
+br\com\basic\lib\repositories\LivroRepositorio.class
